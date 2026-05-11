@@ -7,7 +7,7 @@
     ".": "./src/index.tsx"
   },
   "peerDependencies": {
-    "react": ">=18"
+    "react": "^19.2.6"
   },
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
@@ -15,4 +15,3 @@
     "lint": "eslint ."
   }
 }
-
